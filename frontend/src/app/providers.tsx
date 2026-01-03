@@ -1,4 +1,5 @@
 // This file is used to create consistency across the app, design wise.
+// used in main.tsx
 
 import { ThemeProvider, createTheme } from '@mui/material/styles';
 import CssBaseline from '@mui/material/CssBaseline';
